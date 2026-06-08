@@ -4,16 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+            background-color: #87CEEB;
+            color: white;
+        }
+        .container{
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            color: #87CEEB;
+            box-shadow: 10px;
+        }
+    </style>
 </head>
 <body>
     <header></header>
-    <main>
-        <p id="output"></p>
+    <main class="container">
+        <h1>todo list</h1>
+        <label for="task">add task</label>
+        <input type="text" id="todo-input" placeholder="add a new task...">
+        <button id="add-btn">add task</button>
+
+        <ul id="todo-list">
+            
+
+        </ul>
+        <!--<p id="output"></p>
         <button onclick="submit()">submit</button>
         <button id="subscibe">subscribe</button>
+
+        <h2>
+            local storage
+        </h2>
+        <div>
+            <label for="name">enter your name</label>
+            <input type="text" id="nameInput" required placeholder="john doe">
+            <button id="btn">save</button>
+            <button id="btn1">clear</button>
+        </div>
+        <p id="displayArea">
+            No saved data yet
+        </p>
+        -->
+        
     </main>
     <footer></footer>
+    <!--
     <script src="script.js" type="text/javascript"></script>
     <script src="cookie.js" type="text/javascript"></script>
+    <script src="local.js" type="text/javascript"></script>
+    -->
+    <script src="todo.js"></script>
+    
 </body>
 </html>
